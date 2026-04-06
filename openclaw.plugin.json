@@ -1,0 +1,46 @@
+{
+  "id": "memory-alchemist",
+  "name": "Memory Alchemist",
+  "description": "Lifecycle-governed long-term memory for OpenClaw with scoring, recall, compression, merge, and forgetting.",
+  "capabilities": {
+    "autoRecall": true,
+    "autoCapture": true,
+    "governance": true
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": true,
+    "properties": {
+      "storePath": {
+        "type": "string"
+      },
+      "syncToMemoryMd": {
+        "type": "boolean"
+      },
+      "memoryMdPath": {
+        "type": "string"
+      },
+      "exportTopN": {
+        "type": "number"
+      },
+      "autoRecall": {
+        "type": "boolean"
+      },
+      "autoCapture": {
+        "type": "boolean"
+      },
+      "topK": {
+        "type": "number"
+      },
+      "alpha": {
+        "type": "number"
+      },
+      "decayLambda": {
+        "type": "number"
+      },
+      "maintenanceIntervalMs": {
+        "type": "number"
+      }
+    }
+  }
+}

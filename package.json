@@ -1,0 +1,15 @@
+{
+  "name": "memory-alchemist",
+  "version": "0.1.0",
+  "private": true,
+  "description": "OpenClaw-native memory lifecycle plugin with scoring, compression, merge, and forgetting.",
+  "type": "module",
+  "peerDependencies": {
+    "openclaw": ">=2026.3.13"
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}
